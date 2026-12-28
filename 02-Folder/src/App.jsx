@@ -12,6 +12,7 @@ const App = () => {
       </div> */}
       {/* {Card()} */}
       <Card /> 
+      
       {/* this will automatically import card function from the card.jsx  */}
     </div>
   )
