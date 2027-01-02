@@ -12,6 +12,11 @@ const App = () => {
     SetUsers([30,40,50])
   }
 
+  const btnClicked = () => {
+    SetNum(prev => (prev + 1))
+    SetNum(prev => (prev + 1))
+    SetNum(prev => (prev + 1))
+  }
   function IncreaseNum(){
     SetNum(num+1)
   }
@@ -31,6 +36,7 @@ const App = () => {
       <button onClick={IncreaseNum}>Increase</button> <br />
       <button onClick={DecreaseNum}>Decrease</button> <br />
       <button onClick={JumpNum}>Jump by 5</button>
+      <button onClick={btnClicked}>Jump by 3</button>
     </div>
   )
 }
